@@ -7,6 +7,6 @@ function setup() {
 function draw() {
     background(0);
     if (mouseIsPressed) {
-        circle(width / 2, height / 2, width * 0.8);
+        circlerrrr(width / 2, height / 2, width * 0.8);
     }
 }
